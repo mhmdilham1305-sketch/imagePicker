@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Picker</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+
+        main {
+            width: 50%;
+            margin: auto;
+            text-align: center;
+            margin-top: 120px;
+        }
+
+        #image {
+            width: 500px;
+            margin-top: 20px;
+            border-radius: 10px;
+            max-height: 250px;
+        }
+
+        select {
+            font-size: 20px;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <select name="dropdown" id="dropdown" onchange="showImage()">
+            <option>Pilih Gambar</option>
+            <option value="g1">gambar 1</option>
+            <option value="g2">gambar 2</option>
+            <option value="g3">gambar 3</option>
+            <option value="g4">gambar 4</option>
+            <option value="g5">gambar 5</option>
+        </select>
+        <div class="imageBox">
+            <img src="" alt="" id="image">
+        </div>
+    </main>
+</body>
+<script>
+    function showImage() {
+        let dropDownValue = document.getElementById("dropdown").value
+        let image = document.getElementById("image")
+
+        if (dropDownValue == "g1") {
+            image.src = "image/gambar1.jpg"
+        } else if (dropDownValue == "g2") {
+            image.src = "image/gambar2.jpg"
+        } else if (dropDownValue == "g3") {
+            image.src = "image/gambar3.jpg"
+        } else if (dropDownValue == "g4") {
+            image.src = "image/gambar4.jpg"
+        } else if (dropDownValue == "g5") {
+            image.src = "image/gambar5.jpg"
+        } else {
+            image.style.display = "none"
+        } return
+
+        image.style.display = "block"
+
+    }
+</script>
+
+</html>
